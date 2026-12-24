@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عيد ميلاد نوستي ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:linear-gradient(160deg,#090909,#30000b,#090909);
+ color:white;font-family:Arial,sans-serif;text-align:center;
+ min-height:100vh;padding:25px 16px 50px;
+ overflow-x:hidden;
+}
+h1{color:#ffccd5;font-size:34px;text-shadow:0 0 18px #ff1744}
+button{
+ background:linear-gradient(90deg,#a00028,#ed174c);
+ color:white;border:1px solid #ffb4c4;border-radius:30px;
+ padding:16px 24px;font-size:18px;margin:20px 0;
+}
+#surprise{display:none;max-width:650px;margin:auto}
+.message{
+ background:#ffffff0d;border:1px solid #b8864b;
+ border-radius:18px;padding:22px 17px;
+ text-align:right;line-height:2.2;font-size:19px;
+ box-shadow:0 0 25px #a0002833;
+}
+p{margin:0 0 20px}
+.heart{color:#ff426b;font-size:24px}
+#surprise img{width:100%;height:auto;border-radius:16px;margin-top:25px}
+.signature{font-size:25px;color:#ffd27d;margin:35px 0}
+#surprise{animation:appear 1.5s ease}
+@keyframes appear{from{opacity:0}to{opacity:1}}
+.balloon{position:fixed;bottom:-60px;font-size:30px;animation:up 9s linear infinite;z-index:-1}
+@keyframes up{to{transform:translateY(-120vh) rotate(25deg)}}
+</style>
+</head>
+<body>
+
+<div class="balloon" style="left:10%;animation-delay:1s">🎈</div>
+<div class="balloon" style="left:80%;animation-delay:3s">❤️</div>
+<div class="balloon" style="left:45%;animation-delay:5s">🎈</div>
+
+<h1>نوستييييي ❤️</h1>
+<p>عندي ليك مفاجأة صغيرة يا عمري 🥹</p>
+
+<button id="start" onclick="showSurprise()">اضغطي هنا باش تبدا المفاجأة 🎁</button>
+
+<div id="surprise">
+<div class="heart">❤️ 🎉 ❤️</div>
+<h2>عيد ميلاد سعيد يا نوستي 🥳</h2>
+
+<div class="message">
+<p>نووستيييي عيد ميلاد سعيييد اعمرييي 😁❤️<br>
+كبرت شطوووورتيييييي الفحلة 🥳</p>
+
+<p>ان شاء الله تكوون سنة مليئة بالفرح و السعادة، تستااهلي كللل خيررر يااا اجمل و احن و اطيب قلب ❤️🫂</p>
+
+<p>ربي يحفظك و يخليك ليا ديماا حبيي، ربي يكتبلك ليا حلااليي ❤️🫂</p>
+
+<p>عاام وراا عاام تبقاااي ديمااا تاعيييي ااابب تاااعييي 😁😁❤️❤️❤️❤️🫂</p>
+
+<p>الليلة لييييييتككككك اليووووم حفلة للصبااااححححح مياااار يووووم ذااااا 🥳🥳🥳🥳🥳🥳🥳❤️❤️❤️</p>
+
+<p>نموووووتتتتتت عنكككك انوستيااااا، نعشقككككككككك و رااكي تساالينييي كاادوووووو 😁😁😁❤️❤️❤️❤️🥳🥳🥳🥳🥳</p>
+</div>
+
+<div class="signature">من يحيوح لنوستي ❤️</div>
+<p>🎂 كل عام وانتي فرحتي 🎂</p>
+
+<button onclick="location.reload()">عاودي المفاجأة ❤️</button>
+</div>
+
+<script>
+function showSurprise(){
+ document.getElementById("surprise").style.display="block";
+ document.getElementById("start").style.display="none";
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+</script>
+</body>
+</html>
